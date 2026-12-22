@@ -33,6 +33,7 @@ print(sorted_arr)
 ```
 
 ## Output
+<img width="535" height="397" alt="image" src="https://github.com/user-attachments/assets/a608dc67-f515-4f89-ada4-8ae104e92e9d" />
 
 ## Result
 Thus, the NumPy program to sort each column of a 2D array in ascending order was executed successfully and the output was verified.
