@@ -35,6 +35,7 @@ print(df)
 ```
 
 ## Output
+<img width="505" height="217" alt="image" src="https://github.com/user-attachments/assets/cedcf6c5-22be-4b0f-bfbf-f50a13517137" />
 
 ## Result
 Thus, the Pandas program to create and display a DataFrame with custom index labels was executed successfully and the output was verified.
