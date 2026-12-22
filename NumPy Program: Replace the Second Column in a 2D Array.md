@@ -1,3 +1,5 @@
+## NumPy Program: Replace the Second Column in a 2D Array.md
+
 ## 🎯 Aim
 To write a **NumPy** program that deletes the second column from a given 2D array and inserts a new column at the same position.
 
