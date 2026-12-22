@@ -28,6 +28,7 @@ print("Indices where x >= y:", indices)
 
 
 ## Output
+<img width="371" height="172" alt="image" src="https://github.com/user-attachments/assets/a85046bc-c7ba-4aa6-929a-8a6e6ff5a329" />
 
 ## Result
 Thus, the NumPy program to find the indices where elements of x are greater than or equal to the corresponding elements of y was executed successfully and the output was verified.
