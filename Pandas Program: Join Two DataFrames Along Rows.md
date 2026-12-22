@@ -39,6 +39,7 @@ print("Combined DataFrame:")
 print(new_df)
 ```
 ## Output
+<img width="392" height="262" alt="image" src="https://github.com/user-attachments/assets/42005fb3-5bb5-4d73-bdb5-a80a8a6cc34f" />
 
 ## Result
 Thus, the Pandas program to join two DataFrames along rows was executed successfully and the output was verified.
